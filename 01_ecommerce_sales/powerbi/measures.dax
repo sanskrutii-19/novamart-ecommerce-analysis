@@ -1,0 +1,6 @@
+Revenue = CALCULATE(SUM(orders_delivered[sales]))
+Profit = CALCULATE(SUM(orders_delivered[profit]))
+Orders = DISTINCTCOUNT(orders_delivered[order_id])
+Units Sold = SUM(orders_delivered[quantity])
+Profit Margin = DIVIDE([Profit], [Revenue], 0)
+Average Order Value = DIVIDE([Revenue], [Orders], 0)
